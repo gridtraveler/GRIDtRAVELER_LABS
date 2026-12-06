@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="disc" x2=".28" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#081576"/><stop offset=".55" stop-color="#151b8d"/><stop offset="1" stop-color="#8c7cce"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><circle cx="64" cy="64" r="63"/></clipPath>
+  </defs>
+  <circle cx="64" cy="64" r="63" fill="url(#disc)"/>
+  <g clip-path="url(#frame)">
+    <g fill="#fff">
+      <circle cx="48" cy="12" r="2.9"/><circle cx="59" cy="12" r="2.9"/>
+      <circle cx="70" cy="12" r="2.9"/><circle cx="81" cy="12" r="2.9"/>
+    </g>
+    <path d="M45 18h6l-2 30h-2zm11 0h6l-2 30h-2zm11 0h6l-2 30h-2zm11 0h6l-2 30h-2z" fill="url(#light)"/>
+    <path d="M-3 72c16-2 34-10 48-10v42c-14-2-29 1-42 9z" fill="#fff" opacity=".23"/>
+    <path d="M-4 69c18-2 33-10 50-10m0 7V53c8 2 15 7 19 14v46c-8-7-15-9-23-9-14-1-25 3-37 8m60 1 25-15V57L65 72m-19-6v27c8 3 14 8 19 20" fill="none" stroke="#fff" stroke-width="6.3" stroke-linejoin="miter"/>
+  </g>
+</svg>
